@@ -1930,7 +1930,6 @@ details.omni-troubleshoot pre {
 .omni-atlas {
   display: grid;
   grid-template-columns: minmax(0, 1fr) 300px;
-  align-items: stretch;
   gap: 20px;
   max-width: 1160px;
   margin: 0 auto;
@@ -1938,7 +1937,7 @@ details.omni-troubleshoot pre {
 }
 @media (max-width: 900px) {
   .omni-atlas {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1947,7 +1946,11 @@ details.omni-troubleshoot pre {
   overflow: hidden;
   border-radius: 16px;
   background: #141012;
-  aspect-ratio: 4/3;
+}
+.omni-atlas-stage::before {
+  content: "";
+  display: block;
+  padding-top: 75%;
 }
 .omni-atlas-stage canvas {
   position: absolute;
@@ -1979,18 +1982,27 @@ details.omni-troubleshoot pre {
   pointer-events: none;
 }
 
+.omni-atlas-controls {
+  position: relative;
+}
+
 .omni-atlas-panel {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
   display: flex;
   flex-direction: column;
   gap: 14px;
   padding: 18px 20px;
-  height: 0;
-  min-height: 100%;
-  overflow-y: auto;
-  box-sizing: border-box;
   border: 1px solid var(--omni-line);
   border-radius: 16px;
   background: var(--background);
+}
+@media (max-width: 900px) {
+  .omni-atlas-panel {
+    position: static;
+    overflow: visible;
+  }
 }
 .omni-atlas-panel input[type=range] {
   width: 100%;
@@ -2292,13 +2304,6 @@ details.omni-troubleshoot pre {
   font-weight: var(--semi-bold);
 }
 
-@media (max-width: 900px) {
-  .omni-atlas-panel {
-    height: auto;
-    min-height: 0;
-    overflow: visible;
-  }
-}
 .omni-atlas-legend li {
   margin: 0;
   padding: 1px 6px;

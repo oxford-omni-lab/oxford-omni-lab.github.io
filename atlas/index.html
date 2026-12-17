@@ -513,41 +513,43 @@
     <noscript><p>The viewer needs JavaScript. You can still download the files below.</p></noscript>
   </div>
 
-  <div class="omni-atlas-panel">
-    <div class="omni-atlas-week">
-      <label for="omni-week">Gestational age</label>
-      <output id="omni-week-out">22 weeks</output>
-      <input id="omni-week" type="range" step="1">
-      <div class="omni-atlas-ticks">
+  <div class="omni-atlas-controls">
+    <div class="omni-atlas-panel">
+      <div class="omni-atlas-week">
+        <label for="omni-week">Gestational age</label>
+        <output id="omni-week-out">22 weeks</output>
+        <input id="omni-week" type="range" step="1">
+        <div class="omni-atlas-ticks">
 <span id="omni-week-min"></span><span id="omni-week-max"></span>
 </div>
-      <button type="button" class="omni-atlas-play" id="omni-play" aria-pressed="false">▶ Play through gestation</button>
-    </div>
-
-    <div class="omni-atlas-group">
-      <span class="omni-label">View</span>
-      <div class="omni-seg" role="group" aria-label="View">
-        <button type="button" data-view="3" aria-pressed="true">All</button>
-        <button type="button" data-view="0">Axial</button>
-        <button type="button" data-view="1">Coronal</button>
-        <button type="button" data-view="2">Sagittal</button>
-        <button type="button" data-view="4">3D</button>
+        <button type="button" class="omni-atlas-play" id="omni-play" aria-pressed="false">▶ Play through gestation</button>
       </div>
-    </div>
 
-    <div class="omni-atlas-group">
-      <label class="omni-switch"><input type="checkbox" id="omni-labels" checked> Show labels</label>
-      <select id="omni-labelset" aria-label="Which labels to show" hidden=""></select>
-      <p class="omni-muted omni-atlas-note" id="omni-labelset-note"></p>
-      <label for="omni-opacity" class="omni-muted">Opacity</label>
-      <input id="omni-opacity" type="range" min="0" max="1" step="0.05" value="0.4">
-    </div>
+      <div class="omni-atlas-group">
+        <span class="omni-label">View</span>
+        <div class="omni-seg" role="group" aria-label="View">
+          <button type="button" data-view="3" aria-pressed="true">All</button>
+          <button type="button" data-view="0">Axial</button>
+          <button type="button" data-view="1">Coronal</button>
+          <button type="button" data-view="2">Sagittal</button>
+          <button type="button" data-view="4">3D</button>
+        </div>
+      </div>
 
-    <div class="omni-atlas-group">
-      <span class="omni-label">Legend</span>
-      <ul class="omni-atlas-legend" id="omni-legend"></ul>
-    </div>
+      <div class="omni-atlas-group">
+        <label class="omni-switch"><input type="checkbox" id="omni-labels" checked> Show labels</label>
+        <select id="omni-labelset" aria-label="Which labels to show" hidden=""></select>
+        <p class="omni-muted omni-atlas-note" id="omni-labelset-note"></p>
+        <label for="omni-opacity" class="omni-muted">Opacity</label>
+        <input id="omni-opacity" type="range" min="0" max="1" step="0.05" value="0.4">
+      </div>
 
+      <div class="omni-atlas-group">
+        <span class="omni-label">Legend</span>
+        <ul class="omni-atlas-legend" id="omni-legend"></ul>
+      </div>
+
+    </div>
   </div>
 </div>
 
